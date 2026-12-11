@@ -2,6 +2,8 @@
 
 > **Proof that all four LIQAA SDKs (JS, PHP, Python, Go) implement identical behaviour.**
 
+> **Status — specification stage (December 2026).** The contract is published: scenarios `01-rooms`, `02-tokens` and `03-webhooks` (16 steps). The language runners, scenarios 04–05 and the scripts described below are **the target, not built yet** — until they land, CI validates the scenarios themselves. Contributions welcome.
+
 A single test scenario, executed in matrix CI against every SDK release, every commit. If any SDK drifts from the spec, this turns red. Inspired by [`go/x/text`](https://github.com/golang/text), [`oauth2-test`](https://github.com/oauth2/oauth2-test), and Stripe's internal test suite (which they don't publish).
 
 [![compliance](https://github.com/hartemyaakoub/liqaa-compliance/actions/workflows/matrix.yml/badge.svg)](https://github.com/hartemyaakoub/liqaa-compliance/actions/workflows/matrix.yml)
